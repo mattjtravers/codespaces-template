@@ -1,5 +1,5 @@
 {
-   "name": "PurpleAir Network Digital Twin",
+   "name": "New Codespaces-hosted Project",
    "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
    "features": {
       "ghcr.io/jsburckhardt/devcontainer-features/uv:1": {
